@@ -4,6 +4,8 @@
 
 A slow-motion camera for the M5Stack [CardputerZero](https://docs.m5stack.com/en/CardputerZero). Everything that moves leaves a rainbow trail of itself. Slow time down, then race back into the live picture.
 
+[Video on a real CardputerZero](https://github.com/sl01220/packages/releases/download/demo-videos/sandeviscam-on-cardputerzero.mp4) (24 s, no sound)
+
 *An unofficial fan project, inspired by the Sandevistan in Cyberpunk: Edgerunners. Not made or endorsed by CD PROJEKT RED or Studio Trigger. The pictures show the real app with a drawn test scene in front of it.*
 
 ## Use
