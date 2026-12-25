@@ -1,0 +1,12 @@
+Package: sandeviscam
+Version: 0.3.0
+Architecture: arm64
+Maintainer: sl01220 <273751795+sl01220@users.noreply.github.com>
+Depends: rpicam-apps-core
+Section: APPLaunch
+Priority: optional
+Homepage: https://github.com/sl01220/sandeviscam
+Description: Slow-motion camera with a colour trail
+ Stand the CardputerZero up and everything that moves leaves coloured copies
+ of itself behind. Slow time down, then speed up and join the live picture.
+ Needs the camera. Pictures stay on the device and are gone when it closes.

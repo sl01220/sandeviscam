@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sandeviscam
+Comment=Slow time and leave a trail
+Exec=/usr/share/APPLaunch/bin/sandeviscam
+Icon=share/images/sandeviscam.png
+Terminal=false
+X-Gh0st-Permissions=camera

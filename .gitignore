@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/LICENSES/
+!/Cargo.toml
+!/Cargo.lock
+!/DEBIAN/
+!/src/
+!/assets/
+!/store/
+!/logo/
+!/app-builder.json
+!/build-deb.sh
+!/cross.sh
+!/icon.png
+!/sandeviscam.desktop
